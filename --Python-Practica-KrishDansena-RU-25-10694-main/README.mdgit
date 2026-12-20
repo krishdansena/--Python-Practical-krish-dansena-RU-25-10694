@@ -1,0 +1,1 @@
+"# Python-Practical-Krish_Dansena-RU-25-10694"  initgit add README.mdgit commit -m "first commit"git branch -M maingit remote add origin https://github.com/krishdansena/Python-Practical-Krish_Dansena-RU-25-10694.gitgit push -u origin main
